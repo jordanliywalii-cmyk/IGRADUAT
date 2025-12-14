@@ -1,0 +1,7 @@
+{
+  "name": "iGraduate",
+  "description": "A comprehensive, gamified study companion app for university students with AI tutoring.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
